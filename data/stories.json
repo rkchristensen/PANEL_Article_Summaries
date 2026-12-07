@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-06T15:59:21.759723+00:00",
+  "updated_at": "2026-12-07T16:26:48.076080+00:00",
   "government": [
-    {
-      "title": "Linking Women\u2019s Equality With Government Integrity: Can Gender Budgeting Curb Corruption?",
-      "short_title": "Linking Women\u2019s Equality With Government Integrity: Can Gender Budgeting Curb Corruption?",
-      "url": "https://doi.org/10.1111/gove.70164",
-      "source": "Governance",
-      "published_at": "2026-11-25T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": "This study examines how gender budgeting, a method of resource allocation that considers the impact on women and underrepresented groups, can help reduce corruption. Gender budgeting aims to make government spending more fair and effective, especially for women who often face more corruption. The research found that gender budgeting reduces petty corruption by making public bureaucracies more impartial. It also suggests that in countries where budgets are well-transparent and people are involved, gender budgeting can help reduce grand corruption, which is corruption at a higher level of government."
-    },
-    {
-      "title": "Corruption Perceptions, the Pendleton Act, and Sovereign Borrowing Costs",
-      "short_title": "Corruption Perceptions, the Pendleton Act, and Sovereign Borrowing Costs",
-      "url": "https://doi.org/10.1111/puar.70236",
-      "source": "Public Administration Review",
-      "published_at": "2026-11-22T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": "This study looked at how the Pendleton Act, a law that aimed to reduce corruption in government hiring, affected the government's ability to borrow money. If the Act was effective in stopping corruption, it would mean the government could borrow money at a better rate. The research found that after the Pendleton Act was passed, the government paid about 63 to 84 fewer cents for each dollar borrowed. This means the Act worked as intended and helped the government save money by borrowing at a lower interest rate."
-    },
-    {
-      "title": "Social Norms, State Punishment, and Motivation Crowding in Anti\u2010Corruption Messaging: Experimental Evidence From China",
-      "short_title": "Social Norms, State Punishment, and Motivation Crowding in Anti\u2010Corruption Messaging: Experime\u2026",
-      "url": "https://doi.org/10.1111/gove.70151",
-      "source": "Governance",
-      "published_at": "2026-08-30T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": "This study examines how people's beliefs about corruption influence their attitudes towards fighting it. In a large survey experiment conducted in China, researchers found that when people were told the actual level of tolerance for corruption is much lower than they thought, it made them more likely to want to fight corruption. However, if this information was paired with suggestions of punishment, it seemed to weaken the effect. This shows that simply telling people about how corrupt others are might not be as effective as also showing what actions can be taken against it."
-    },
     {
       "title": "Bridging the Physical\u2013Institutional Gap: Spatiotemporal Evolution of Three-Dimensional Urbanization Coupling Coordination and Differentiated Governance in China\u2019s Shrinking Cities",
       "short_title": "Bridging the Physical\u2013Institutional Gap: Spatiotemporal Evolution of Three-Dimensional Urbaniz\u2026",
@@ -101,15 +74,6 @@
       "plain_summary": "The smuggling of goods and currency through official channels in Iran remains a significant issue despite various laws enacted over the years. While there have been efforts like the 2013 Anti-Smuggling Law and subsequent amendments, this practice has not decreased but may have worsened in some areas such as reverse smuggling and organized currency trafficking. This article examines how well these laws balance different goals like prevention, repression, rehabilitation, and compensation. It found that while there are positive changes, the law still faces major issues including a broad definition of smuggling, multiple bodies leading to lengthy proceedings, disproportionate penalties, and weak enforcement due to corruption."
     },
     {
-      "title": "Algorithmic Governance in Public Administration: An Analysis of the Challenges of Accountability, Transparency, and Responsibility in Artificial Intelligence\u2013Based Decision-Making",
-      "short_title": "Algorithmic Governance in Public Administration: An Analysis of the Challenges of Accountabili\u2026",
-      "url": "https://doi.org/10.61838/kman.isslp.596",
-      "source": "Interdisciplinary Studies in Society, Law, and Politics",
-      "published_at": "2027-01-01T00:00:00+00:00",
-      "sentiment": "positive",
-      "plain_summary": "The use of AI in public administration has changed how decisions are made, bringing new challenges in areas like transparency, accountability, and responsibility. While AI can improve efficiency, it can also make decisions less understandable and harder to hold accountable. To address these issues, it's important for public authorities to provide clear explanations for AI decisions, ensure they remain legally responsible for AI-generated outcomes, and have mechanisms like oversight, impact assessments, and judicial review. Combining AI with existing legal principles can help balance efficiency with accountability, ensuring that AI systems are transparent and subject to review."
-    },
-    {
       "title": "Prevention of Conflicts of Interest in Integrated Territorial Development in Moscow: Implementation of CSTO Anti-Corruption Standards in Urban Planning Zoning",
       "short_title": "Prevention of Conflicts of Interest in Integrated Territorial Development in Moscow: Implement\u2026",
       "url": "https://doi.org/10.18572/2500-0292-2026-4-9-14",
@@ -141,70 +105,43 @@
       "short_title": "AI Regulation and Its Social Impacts on Public Policy",
       "url": "https://doi.org/10.55737/rl.v5i1.26181",
       "source": "Regional Lens",
-      "published_at": "2026-12-06T15:58:38.225013+00:00",
+      "published_at": "2026-12-07T15:41:09.743265+00:00",
       "sentiment": "positive",
       "plain_summary": "AI is now a key part of how governments make decisions in many areas like healthcare, policing, and welfare. As more AI systems are used, it's important to have rules to make sure they work fairly and don't cause problems. These rules help ensure that AI doesn't lead to unfair treatment or less democracy. By carefully watching how AI is used, we can make sure it helps people and doesn't hurt them."
-    },
-    {
-      "title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bilan d\u2019une recherche immersive en Police Judiciaire fran\u00e7aise",
-      "short_title": "Le facteur \u00e9motionnel de l\u2019activit\u00e9 : analyser les \u00ab angles morts \u00bb pour am\u00e9liorer la QVCT. Bi\u2026",
-      "url": "https://doi.org/10.3917/gmp.pr1.0009",
-      "source": "Gestion et management public",
-      "published_at": "2026-12-06T15:58:29.945289+00:00",
-      "sentiment": "negative",
-      "plain_summary": "This research focuses on understanding the emotional risks in police work and how they manage their emotions to improve job satisfaction. It was conducted by observing various police units like forensic science, digital investigation, financial division, criminal division, anti-terrorism unit, and more over 26 days. The study found two key emotions that are hard for them to express: interest and frustration. These emotions make it difficult for officers to discuss their work-related feelings openly, leading to invisible or undiscussed labor."
-    },
-    {
-      "title": "A blockchain-based digital governance framework for public subsidy reform: a design science approach",
-      "short_title": "A blockchain-based digital governance framework for public subsidy reform: a design science ap\u2026",
-      "url": "https://doi.org/10.1504/eg.2028.10082535",
-      "source": "Electronic Government, an International Journal",
-      "published_at": "2026-12-06T15:58:28.602900+00:00",
-      "sentiment": "positive",
-      "plain_summary": null
     },
     {
       "title": "A Policy Analysis of PFAS Regulations in Maine and the US Federal Government",
       "short_title": "A Policy Analysis of PFAS Regulations in Maine and the US Federal Government",
       "url": "https://doi.org/10.53558/wsmtdy02",
       "source": "Maine Policy Review",
-      "published_at": "2026-12-06T15:58:28.602731+00:00",
+      "published_at": "2026-12-07T15:41:09.743159+00:00",
       "sentiment": "positive",
       "plain_summary": "Per- and polyfluoroalkyl substances (PFAS) are harmful chemicals found in many products that have contaminated the environment. The US government has not uniformly addressed PFAS issues, but some states like Maine have taken strong actions. Maine has implemented various measures such as education, labeling requirements, and bans on certain agricultural practices. They also have unique regulations like banning the use of PFAS in food products like beef, dairy, and eggs."
     },
     {
-      "title": "Data Science as a Catalyst for Audit Transformation",
-      "short_title": "Data Science as a Catalyst for Audit Transformation",
-      "url": "https://doi.org/10.56251/clyp9463",
-      "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-06T15:58:28.602422+00:00",
-      "sentiment": "positive",
-      "plain_summary": "Data science has become crucial as we generate vast amounts of information daily. It helps transform this data into useful insights for better decision-making across various sectors. For audit institutions, integrating data science can enhance their ability to manage public funds more effectively and improve accountability. By using data science, audits can provide clearer and more accurate reports that recommend improvements faster, which benefits the overall administration and improves citizens' quality of life."
-    },
-    {
-      "title": "Technology is Advancing Every Day, We Think Oversight Should Too!",
-      "short_title": "Technology is Advancing Every Day, We Think Oversight Should Too!",
-      "url": "https://doi.org/10.56251/tydf1981",
-      "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-06T15:58:28.602159+00:00",
-      "sentiment": "positive",
+      "title": "Market Failure or Government Failure? A Response to Jaworski",
+      "short_title": "Market Failure or Government Failure? A Response to Jaworski",
+      "url": "https://doi.org/10.12747/bejr2013.01.08",
+      "source": "Business Ethics Journal Review",
+      "published_at": "2026-12-07T15:29:38.184577+00:00",
+      "sentiment": "negative",
       "plain_summary": null
     },
     {
-      "title": "Killer Robots \u2013 A Case for SAIs",
-      "short_title": "Killer Robots \u2013 A Case for SAIs",
-      "url": "https://doi.org/10.56251/ojyp9121",
-      "source": "International Journal of Government Auditing",
-      "published_at": "2026-12-06T15:58:28.602123+00:00",
+      "title": "A blockchain-based digital governance framework for public subsidy reform: a design science approach",
+      "short_title": "A blockchain-based digital governance framework for public subsidy reform: a design science ap\u2026",
+      "url": "https://doi.org/10.1504/eg.2028.10082535",
+      "source": "Electronic Government, an International Journal",
+      "published_at": "2026-12-07T15:29:37.450130+00:00",
       "sentiment": "positive",
-      "plain_summary": "This paper discusses a scenario where autonomous killer robots are used in warfare without human intervention. These robots can make decisions about who to target based on AI algorithms trained to recognize certain uniforms. If one of these drones targets and kills an enemy soldier who is surrendering, it would violate international laws. Another concern is if the robot makes a mistake by attacking another similar system, leading to unintended conflicts."
+      "plain_summary": null
     },
     {
       "title": "The dark side of public service motivation : Analysis of noble cause corruption based on the Lebanese case",
       "short_title": "The dark side of public service motivation : Analysis of noble cause corruption based on the L\u2026",
       "url": "https://doi.org/10.3917/e.gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-06T15:58:28.601731+00:00",
+      "published_at": "2026-12-07T15:29:36.752611+00:00",
       "sentiment": "negative",
       "plain_summary": "This study examines how public service motivation can lead to noble cause corruption in Lebanon, where there's a lot of social and economic hardship. The research found that feelings like compassion and selflessness often push people into doing good deeds for noble causes, but these actions sometimes involve corrupt practices. This leads to internal conflicts as the person feels both guilty and supported by their work environment. Factors like physical exchanges, personal space in the workplace, and close relationships with users can make it easier for this type of corruption to happen."
     },
@@ -213,16 +150,52 @@
       "short_title": "La face sombre de la motivation de service public : Analyse de la corruption pour une cause no\u2026",
       "url": "https://doi.org/10.3917/gmp.pr1.0018",
       "source": "Gestion et management public",
-      "published_at": "2026-12-06T15:58:28.601520+00:00",
+      "published_at": "2026-12-07T15:29:36.752395+00:00",
       "sentiment": "negative",
       "plain_summary": "This study examines how public service motivation can lead to corruption for a noble cause in Lebanon, where corruption is prevalent and social issues are challenging. Based on interviews with 32 Lebanese public servants, the research explores how feelings of compassion and self-sacrifice related to public service motivation might encourage them to engage in corrupt behavior for what they see as a good cause. The study highlights that these motivations can lead to behaviors like providing extra support or shielding users from punishment. This can create internal conflicts within the public servant due to their emotional connection with those affected."
     },
     {
-      "title": "Market Failure or Government Failure? A Response to Jaworski",
-      "short_title": "Market Failure or Government Failure? A Response to Jaworski",
-      "url": "https://doi.org/10.12747/bejr2013.01.08",
-      "source": "Business Ethics Journal Review",
-      "published_at": "2026-12-06T15:58:28.601188+00:00",
+      "title": "ANTI-CORRUPTION CULTURE AS A FACTOR OF UNIVERSITY ECONOMIC RESILIENCE",
+      "short_title": "ANTI-CORRUPTION CULTURE AS A FACTOR OF UNIVERSITY ECONOMIC RESILIENCE",
+      "url": "https://doi.org/10.32782/2312-7872.4.2026.9",
+      "source": "Economics and Management",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "sentiment": "negative",
+      "plain_summary": null
+    },
+    {
+      "title": "Government Audits of Municipal Corruption and Belief Updating: Experimental Evidence",
+      "short_title": "Government Audits of Municipal Corruption and Belief Updating: Experimental Evidence",
+      "url": "https://doi.org/10.1177/00104140261514042",
+      "source": "Comparative Political Studies",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "sentiment": "negative",
+      "plain_summary": null
+    },
+    {
+      "title": "Capital Gains or Pains? Capital Structure, Corruption, and Firm Performance in ASEAN Markets",
+      "short_title": "Capital Gains or Pains? Capital Structure, Corruption, and Firm Performance in ASEAN Markets",
+      "url": "https://doi.org/10.47836/ijeam.20.3.04",
+      "source": "International Journal of Economics and Management",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "sentiment": "negative",
+      "plain_summary": null
+    },
+    {
+      "title": "The Authority of Village Heads in Managing Village Funds and the Potential for Corruption Offenses in the Era of Village Autonomy",
+      "short_title": "The Authority of Village Heads in Managing Village Funds and the Potential for Corruption Offe\u2026",
+      "url": "https://doi.org/10.58806/ijirme.2026.v5i12n02",
+      "source": "International Journal of Innovative Research in Multidisciplinary Education",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "sentiment": "negative",
+      "plain_summary": null
+    },
+    {
+      "title": "Committed, Yet Strained: An Investigation of How Witnessing Corruption Shapes the Interplay Between Public Sector Commitment and Job-Related Strain",
+      "short_title": "Committed, Yet Strained: An Investigation of How Witnessing Corruption Shapes the Interplay Be\u2026",
+      "url": "https://doi.org/10.1080/01900692.2026.2760467",
+      "source": "International Journal of Public Administration",
+      "published_at": "2026-12-06T00:00:00+00:00",
       "sentiment": "negative",
       "plain_summary": null
     },
@@ -240,6 +213,15 @@
       "short_title": "Women-Led Corruption Networks in The Sex Industry and Environmental Vulnerability: A Political\u2026",
       "url": "https://doi.org/10.58451/ijebss.v3i8.317",
       "source": "International Journal of Engineering Business and Social Science",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "sentiment": "negative",
+      "plain_summary": null
+    },
+    {
+      "title": "Korrupsiyaga qarshi kurashishda raqamli texnologiyalardan va sun\u2019iy intellektdan foydalanish bo\u2018yicha xorijiy tajriba",
+      "short_title": "Korrupsiyaga qarshi kurashishda raqamli texnologiyalardan va sun\u2019iy intellektdan foydalanish b\u2026",
+      "url": "https://doi.org/10.47689/2181-1415-vol7-iss6-pp36-44",
+      "source": "\u041e\u0431\u0449\u0435\u0441\u0442\u0432\u043e \u0438 \u0438\u043d\u043d\u043e\u0432\u0430\u0446\u0438\u0438",
       "published_at": "2026-12-05T00:00:00+00:00",
       "sentiment": "negative",
       "plain_summary": null
@@ -299,48 +281,12 @@
       "plain_summary": null
     },
     {
-      "title": "An Economic Evaluation of the Impact of Corruption on Healthcare Delivery in Nigeria",
-      "short_title": "An Economic Evaluation of the Impact of Corruption on Healthcare Delivery in Nigeria",
-      "url": "https://doi.org/10.56201/ijefm.v9.no9.2024.pg1.13",
-      "source": "INTERNATIONAL JOURNAL OF ECONOMICS AND FINANCIAL MANAGEMENT",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": null
-    },
-    {
-      "title": "Bribery and Extortion: Piracy and Political Corruption after Pompeius Magnus' Campaign in 67 BCE",
-      "short_title": "Bribery and Extortion: Piracy and Political Corruption after Pompeius Magnus' Campaign in 67 B\u2026",
-      "url": "https://doi.org/10.1556/068.2026.00256",
-      "source": "Acta Antiqua Academiae Scientiarum Hungaricae",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": null
-    },
-    {
-      "title": "Capital Gains or Pains? Capital Structure, Corruption, and Firm Performance in ASEAN Markets",
-      "short_title": "Capital Gains or Pains? Capital Structure, Corruption, and Firm Performance in ASEAN Markets",
-      "url": "https://doi.org/10.47836/ijeam.20.3.04",
-      "source": "International Journal of Economics and Management",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": null
-    },
-    {
       "title": "Organizational Ethics and Productivity in Public Health Sector in Rivers State",
       "short_title": "Organizational Ethics and Productivity in Public Health Sector in Rivers State",
       "url": "https://doi.org/10.56201/jpaswr.v9.no1.2024.pg101.126",
       "source": "JOURNAL OF PUBLIC ADMINISTRATION AND SOCIAL WELFARE RESEARCH",
       "published_at": "2026-12-03T00:00:00+00:00",
       "sentiment": "negative",
-      "plain_summary": null
-    },
-    {
-      "title": "Non-governmental organizations engagement in public sector procurement governance: Institutional pathways to transparency",
-      "short_title": "Non-governmental organizations engagement in public sector procurement governance: Institution\u2026",
-      "url": "https://doi.org/10.22495/jgrv15i4siart4",
-      "source": "Journal of Governance and Regulation",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "sentiment": "positive",
       "plain_summary": null
     },
     {
@@ -368,15 +314,6 @@
       "source": "International Journal of Sustainable Supply Chain Management",
       "published_at": "2026-12-02T00:00:00+00:00",
       "sentiment": "negative",
-      "plain_summary": null
-    },
-    {
-      "title": "Flowers of the Pleasure Quarter Gained Rebirth : Female Performance and Its Cultural Significance in Two Anti-Prostitution Films",
-      "short_title": "Flowers of the Pleasure Quarter Gained Rebirth : Female Performance and Its Cultural Significa\u2026",
-      "url": "https://doi.org/10.1515/jcfs-2026-0052",
-      "source": "Journal of Chinese Film Studies",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "sentiment": "positive",
       "plain_summary": null
     },
     {
@@ -416,15 +353,6 @@
       "plain_summary": null
     },
     {
-      "title": "Citizens' perceptions of accountability in AI-based public sector decision making",
-      "short_title": "Citizens' perceptions of accountability in AI-based public sector decision making",
-      "url": "https://doi.org/10.1016/j.giq.2026.102189",
-      "source": "Government Information Quarterly",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "sentiment": "positive",
-      "plain_summary": null
-    },
-    {
       "title": "Effectiveness of core strengthening versus anti-gravity lower-limb strengthening on dynamic balance, gait and activities of daily living in geriatric population: a randomized controlled trial",
       "short_title": "Effectiveness of core strengthening versus anti-gravity lower-limb strengthening on dynamic ba\u2026",
       "url": "https://doi.org/10.18203/2394-6040.ijcmph20264599",
@@ -432,135 +360,9 @@
       "published_at": "2026-11-30T00:00:00+00:00",
       "sentiment": "positive",
       "plain_summary": null
-    },
-    {
-      "title": "Association of anti-VEGF knowledge and attitudes with self-reported treatment interruption: a temporally separated classification study",
-      "short_title": "Association of anti-VEGF knowledge and attitudes with self-reported treatment interruption: a\u2026",
-      "url": "https://doi.org/10.3389/fpubh.2026.1984919",
-      "source": "Frontiers in Public Health",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "sentiment": "positive",
-      "plain_summary": null
-    },
-    {
-      "title": "Pouch-and-tunnel technique with subepithelial connective tissue graft for root coverage of an isolated Miller class II gingival recession: a case report",
-      "short_title": "Pouch-and-tunnel technique with subepithelial connective tissue graft for root coverage of an\u2026",
-      "url": "https://doi.org/10.18203/2394-6040.ijcmph20264615",
-      "source": "International Journal Of Community Medicine And Public Health",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": null
-    },
-    {
-      "title": "ETHICAL GOVERNANCE AS A PILLAR OF NATIONAL SECURITY: ASSESSING THE IMPACT OF PUBLIC SECTOR INTEGRITY ON STATE RESILIENCE IN PAKISTAN",
-      "short_title": "ETHICAL GOVERNANCE AS A PILLAR OF NATIONAL SECURITY: ASSESSING THE IMPACT OF PUBLIC SECTOR INT\u2026",
-      "url": "https://doi.org/10.68156/0f5nd977",
-      "source": "Insights (Bhalwal) International Journal of Humanities, Management, and Social Sciences",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": null
-    },
-    {
-      "title": "The Impact of Forensic Auditing, The Code of Ethics for Indonesian Accountants, and the Public Accountant Law on the Elimination of Corruption at PT PLN",
-      "short_title": "The Impact of Forensic Auditing, The Code of Ethics for Indonesian Accountants, and the Public\u2026",
-      "url": "https://doi.org/10.47191/jefms/v9-i11-38",
-      "source": "Journal of Economics, Finance And Management Studies",
-      "published_at": "2026-11-25T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": "This study looked at how forensic auditing, the Code of Ethics for Indonesian Accountants, and the Public Accountant Law help reduce corruption at PT PLN. The research found that these measures work together to make sure that the company operates more honestly. Practitioners can use this information to understand how these legal and ethical frameworks can prevent corruption in their own work. By following these guidelines, they can ensure their organizations are more transparent and accountable."
-    },
-    {
-      "title": "Algorithmic Management in Australian Workplaces: A Study on Transparency, Accountability and Worker Protection in AI-Driven Employment Decisions",
-      "short_title": "Algorithmic Management in Australian Workplaces: A Study on Transparency, Accountability and W\u2026",
-      "url": "https://doi.org/10.54254/2753-7048/2026.39408",
-      "source": "Lecture Notes in Education Psychology and Public Media",
-      "published_at": "2026-11-24T00:00:00+00:00",
-      "sentiment": "positive",
-      "plain_summary": "This study looks at how AI is used in workplaces in Australia, particularly in hiring, performance reviews, pay, and promotions. While AI can help make decisions faster, the current laws don't fully protect workers. The laws are mostly reactive, meaning workers can only get help after they've been unfairly treated. The study suggests adding more steps before AI makes decisions, like letting workers know what the AI is doing and why, having a human review the AI's decisions, and making sure the AI isn't used to make all decisions."
-    },
-    {
-      "title": "State\u2010Controlled Fact\u2010Checking During COVID\u201019: A Case of Thailand's Anti\u2010Fake News Center",
-      "short_title": "State\u2010Controlled Fact\u2010Checking During COVID\u201019: A Case of Thailand's Anti\u2010Fake News Center",
-      "url": "https://doi.org/10.1111/aspp.70115",
-      "source": "Asian Politics &amp; Policy",
-      "published_at": "2026-11-20T00:00:00+00:00",
-      "sentiment": "positive",
-      "plain_summary": "Fact-checking is a common response to fake news, especially in authoritarian countries like Thailand. The Anti-Fake News Center (AFNC), a state-controlled fact-checking organization, often performs more repressive functions rather than genuinely verifying false information. Instead of ensuring accurate information, AFNC helps the government monitor critics and control the spread of information, which can be used to suppress dissent and promote state narratives. This practice shows how authoritarian regimes use fact-checking to control information and maintain power."
-    },
-    {
-      "title": "Local Government Politics and Governance: Local Government Governance Innovation in Realizing Responsive Public Services",
-      "short_title": "Local Government Politics and Governance: Local Government Governance Innovation in Realizing\u2026",
-      "url": "https://doi.org/10.70188/vmwb0q46",
-      "source": "Business Regulation and Integrity Law (BRILAW)",
-      "published_at": "2026-11-20T00:00:00+00:00",
-      "sentiment": "positive",
-      "plain_summary": "This study looks at how local governments can improve their services to better meet the needs of their communities. It identifies several ways local governments are innovating, such as using digital tools, combining services from different departments, and listening to community feedback. These innovations help make services more responsive and accessible. However, there are challenges like uneven access to technology and bureaucratic resistance."
-    },
-    {
-      "title": "Effect of Transparency and Accountability Mechanisms on Public Procurement Performance in Gasabo District, Rwanda: A Case of Transparency International Rwanda",
-      "short_title": "Effect of Transparency and Accountability Mechanisms on Public Procurement Performance in Gasa\u2026",
-      "url": "https://doi.org/10.59765/gdr74l",
-      "source": "journal of research, innovation and implication in education",
-      "published_at": "2026-11-18T00:00:00+00:00",
-      "sentiment": "positive",
-      "plain_summary": null
-    },
-    {
-      "title": "CORRUPTION, POLITICAL INTERFERENCE AND BREACH OF CONTRACT IN NIGERIA\u2019S PUBLIC PROCUREMENT SYSTEM: EVIDENCE FROM RIVERS, ABIA AND IMO STATES",
-      "short_title": "CORRUPTION, POLITICAL INTERFERENCE AND BREACH OF CONTRACT IN NIGERIA\u2019S PUBLIC PROCUREMENT SYST\u2026",
-      "url": "https://doi.org/10.68258/cultural_policy_management.65964",
-      "source": "African Journal of Cultural Policy and Management",
-      "published_at": "2026-11-13T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": "This study looked at public procurement in Nigeria's Rivers, Abia, and Imo states. It found that corruption, political interference, and delayed payments were strongly linked to breaches in contracts. The stronger these factors are, the more often contracts were not followed. To improve this, the study suggests making the process more transparent, having independent oversight, and ensuring payments are made on time."
-    },
-    {
-      "title": "Institutional corruption and the architecture of divergence: purpose\u2013outcome misalignment in a Haitian regional public university",
-      "short_title": "Institutional corruption and the architecture of divergence: purpose\u2013outcome misalignment in a\u2026",
-      "url": "https://doi.org/10.1080/23322969.2026.2761356",
-      "source": "Policy Reviews in Higher Education",
-      "published_at": "2026-11-12T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": null
-    },
-    {
-      "title": "Governing Through Values: Pangngadereng Service Ethics, Accountability, Transparency, and Citizen Trust in Makassar, Indonesia",
-      "short_title": "Governing Through Values: Pangngadereng Service Ethics, Accountability, Transparency, and Citi\u2026",
-      "url": "https://doi.org/10.62503/gr.v4i2.134",
-      "source": "Government &amp; Resilience",
-      "published_at": "2026-11-10T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": "This study examines how service ethics based on local values in Makassar, Indonesia, influence citizen trust. It found that service ethics, accountability, and transparency are interconnected, with service ethics having a strong influence on both accountability and transparency. The study used a validated instrument to measure these values and found that service ethics strongly predicted accountability and transparency, which in turn predicted trust. The research provides a practical tool for local governments to monitor interaction quality."
-    },
-    {
-      "title": "Corruption as a Governance Challenge in Kenya. A Case of Meru County",
-      "short_title": "Corruption as a Governance Challenge in Kenya. A Case of Meru County",
-      "url": "https://doi.org/10.70619/vol6iss3pp1-9-973",
-      "source": "Journal of Public Policy and Governance",
-      "published_at": "2026-11-08T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": "Corruption is a significant issue in Kenya, especially in devolved units like Meru County. This study found that nepotism and favoritism in hiring are the most common forms of corruption, with 71% of respondents agreeing. Misuse of public funds and embezzlement of county resources are also prevalent. The study recommends measures such as competitive recruitment processes, transparent expenditure reporting, and publishing tender awards to increase public scrutiny and reduce corruption."
     }
   ],
   "nonprofit": [
-    {
-      "title": "Restructuring Accountability Through Participatory Grantmaking: Towards a Dialogic Approach",
-      "short_title": "Restructuring Accountability Through Participatory Grantmaking: Towards a Dialogic Approach",
-      "url": "https://doi.org/10.1177/08997640261501954",
-      "source": "Nonprofit and Voluntary Sector Quarterly",
-      "published_at": "2026-11-16T00:00:00+00:00",
-      "sentiment": "positive",
-      "plain_summary": "Traditional grantmaking often leads to power imbalances where organizations with more resources make decisions that can sometimes ignore the needs of the communities they aim to help. Participatory grantmaking tries to change this by giving more decision-making power to the communities themselves. Our research shows that by doing this, it creates new ways of sharing power and responsibility. It also helps to prevent conflicts between the community's decisions and the rules set by bigger organizations."
-    },
-    {
-      "title": "From Reporting to Regulation: The Making and Governance of Financial Resilience Through the Charity Statement of Recommended Practice in England and Wales",
-      "short_title": "From Reporting to Regulation: The Making and Governance of Financial Resilience Through the Ch\u2026",
-      "url": "https://doi.org/10.1177/08997640261495470",
-      "source": "Nonprofit and Voluntary Sector Quarterly",
-      "published_at": "2026-11-12T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": "This study looks at how charities in England and Wales developed a new accounting standard called SORP. Before this, charities didn't have a clear way to report their finances. The new standard was created to help charities be more transparent and accountable, especially after some scandals in the 1980s. By making financial reporting standardized, charities became easier to understand and manage, which helped regulators oversee them better."
-    },
     {
       "title": "Islamic Political Ethics and the Sustainability of Public Institutions: Reassessing Amanah, 'Adl and Shura in Contemporary Muslim Societies",
       "short_title": "Islamic Political Ethics and the Sustainability of Public Institutions: Reassessing Amanah, 'A\u2026",
@@ -580,6 +382,15 @@
       "plain_summary": "The study proposes a cybernetic diagnostic tool called RAS-VI (Resilience-Adaptability-Synergy-Diversity Index) for evaluating the effectiveness of anti-narcotics policies at different levels. This model uses principles from cybernetics and systems theory to assess how well regional anti-narcotics systems can adapt, work together, and maintain stability. Key indicators like resilience, adaptability, synergy, and diversity are used to measure these aspects. By applying RAS-VI, policymakers can better understand the strengths and weaknesses of their system and improve its overall effectiveness in managing drug issues."
     },
     {
+      "title": "COMMUNICATING GLOBAL ANTI-CORRUPTION NORMS AND DOMESTIC GOVERNANCE EFFECTIVENESS: AN ASSESSMENT OF INTERNATIONAL ACCOUNTABILITY IN NIGERIA",
+      "short_title": "COMMUNICATING GLOBAL ANTI-CORRUPTION NORMS AND DOMESTIC GOVERNANCE EFFECTIVENESS: AN ASSESSMEN\u2026",
+      "url": "https://doi.org/10.70382/tijfrms.v14i7.092",
+      "source": "International Journal of Financial Research and Management Science",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "sentiment": "negative",
+      "plain_summary": null
+    },
+    {
       "title": "Conceptions of Accountability Reflected in PA and SW Curricula: Why It Matters in Understanding Nonprofit Management Education",
       "short_title": "Conceptions of Accountability Reflected in PA and SW Curricula: Why It Matters in Understandin\u2026",
       "url": "https://doi.org/10.1177/15236803261501831",
@@ -596,78 +407,6 @@
       "published_at": "2026-12-04T00:00:00+00:00",
       "sentiment": "negative",
       "plain_summary": null
-    },
-    {
-      "title": "Constitutional Diversity of Anti-Corruption Provisions and International Legal Standards",
-      "short_title": "Constitutional Diversity of Anti-Corruption Provisions and International Legal Standards",
-      "url": "https://doi.org/10.18572/2071-1190-2026-4-7-11",
-      "source": "INTERNATIONAL CRIMINAL LAW AND INTERNATIONAL JUSTICE",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": "This article looks at how different countries' constitutions handle anti-corruption laws. It finds that most constitutions have similar ways of dealing with corruption, which can help create better anti-corruption rules. By understanding these common practices, we can make stronger anti-corruption laws that work for everyone. This is important because constitutions are like the highest rules in a country, and they help set up the system to fight corruption."
-    },
-    {
-      "title": "Non-governmental organizations engagement in public sector procurement governance: Institutional pathways to transparency",
-      "short_title": "Non-governmental organizations engagement in public sector procurement governance: Institution\u2026",
-      "url": "https://doi.org/10.22495/jgrv15i4siart4",
-      "source": "Journal of Governance and Regulation",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "sentiment": "positive",
-      "plain_summary": null
-    },
-    {
-      "title": "Local Government Politics and Governance: Local Government Governance Innovation in Realizing Responsive Public Services",
-      "short_title": "Local Government Politics and Governance: Local Government Governance Innovation in Realizing\u2026",
-      "url": "https://doi.org/10.70188/vmwb0q46",
-      "source": "Business Regulation and Integrity Law (BRILAW)",
-      "published_at": "2026-11-20T00:00:00+00:00",
-      "sentiment": "positive",
-      "plain_summary": "This study looks at how local governments can improve their services to better meet the needs of their communities. It identifies several ways local governments are innovating, such as using digital tools, combining services from different departments, and listening to community feedback. These innovations help make services more responsive and accessible. However, there are challenges like uneven access to technology and bureaucratic resistance."
-    },
-    {
-      "title": "Institutional readiness for business process integration in Tanzania\u2019s public sector: a TOE-based analysis",
-      "short_title": "Institutional readiness for business process integration in Tanzania\u2019s public sector: a TOE-ba\u2026",
-      "url": "https://doi.org/10.1108/tg-05-2026-0260",
-      "source": "Transforming Government: People, Process and Policy",
-      "published_at": "2026-11-06T00:00:00+00:00",
-      "sentiment": "positive",
-      "plain_summary": "This study looked at how ready Tanzania's public sector is for better connecting its different government departments and services. They found that strong support from government leaders and clear plans are very important. Also, having good technology like computers and internet is crucial. But the biggest challenge is having enough money to keep these systems running and improving them."
-    },
-    {
-      "title": "Whistleblowing Policy and Anti-Corruption Effort in Nigeria's Public Sector, 2015-2024",
-      "short_title": "Whistleblowing Policy and Anti-Corruption Effort in Nigeria's Public Sector, 2015-2024",
-      "url": "https://doi.org/10.56201/jpaswr.v10.no10.2025.pg1.18",
-      "source": "JOURNAL OF PUBLIC ADMINISTRATION AND SOCIAL WELFARE RESEARCH",
-      "published_at": "2026-10-30T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": "This study looked at how Nigeria's public sector handles whistleblowing and anti-corruption efforts from 2015 to 2024. It found that while the policy helped recover some public funds, it faced many challenges like weak laws, lack of protection for whistleblowers, and poor coordination among agencies. Many whistleblowers faced retaliation, which discouraged them from coming forward. The study suggests making stronger laws, improving how agencies work together, and educating the public more to make the policy more effective."
-    },
-    {
-      "title": "Muslim Students Trust in Government Institutions: The Role of Religiosity, Administrative Transparency, and Public Service Quality in a Muslim-Majority Context",
-      "short_title": "Muslim Students Trust in Government Institutions: The Role of Religiosity, Administrative Tran\u2026",
-      "url": "https://doi.org/10.31000/jgcs.v10i2.17124",
-      "source": "Journal of Government and Civil Society",
-      "published_at": "2026-10-13T00:00:00+00:00",
-      "sentiment": "positive",
-      "plain_summary": "Public trust in government institutions is crucial for effective governance, especially among educated youth in Muslim-majority societies. This study found that university students' trust in government is influenced by factors like religiosity, administrative transparency, and service quality. The research showed that service quality has the most significant impact on students' trust, more so than transparency or religious values. The study suggests that improving service quality is the most effective strategy for building trust in government institutions among young people."
-    },
-    {
-      "title": "Citizen Trust and Digital Governance Transformation: Ethical Challenges and Artificial Intelligence Governance in the Public Sector",
-      "short_title": "Citizen Trust and Digital Governance Transformation: Ethical Challenges and Artificial Intelli\u2026",
-      "url": "https://doi.org/10.31000/jgcs.v10i2.16509",
-      "source": "Journal of Government and Civil Society",
-      "published_at": "2026-10-09T00:00:00+00:00",
-      "sentiment": "positive",
-      "plain_summary": "This study explores how public trust in AI-driven government services is growing, focusing on ethical considerations, explainable AI, and digital government transformation. It shows a rise in academic publications about these topics, indicating increasing interest in making AI more transparent and accountable. Key countries like the US, Germany, the UK, the Netherlands, and China are major contributors to this research. The findings highlight the importance of making AI understandable, ensuring ethical governance, and promoting transparency to build trust with citizens."
-    },
-    {
-      "title": "Corruption Network in Bank BJB Advertising Procurement: An NVivo Content Analysis",
-      "short_title": "Corruption Network in Bank BJB Advertising Procurement: An NVivo Content Analysis",
-      "url": "https://doi.org/10.31000/jgcs.v10i2.16754",
-      "source": "Journal of Government and Civil Society",
-      "published_at": "2026-10-09T00:00:00+00:00",
-      "sentiment": "negative",
-      "plain_summary": "This study examines corruption in the Bank BJB advertising procurement case, analyzing eight news reports from different media sources. The findings show that corruption was sustained through patronage, mutual benefit relationships, brokers, and informal networks. These practices led to financial losses for the state, policy distortions, reduced oversight, and declining accountability. The study highlights how actor configurations and relational mechanisms support organized corruption, offering insights for improving transparency and governance in public procurement."
     }
   ]
 }
